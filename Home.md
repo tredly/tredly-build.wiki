@@ -1,2 +1,2 @@
 
-## Please [visit the main Tredly Wiki](https://github.com/tredly/tredly-host/wiki)
+Documentation and wiki for all Tredly products is available at http://www.tredly.com/docs
